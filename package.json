@@ -1,0 +1,42 @@
+{
+  "name": "cdk8s",
+  "version": "1.0.0",
+  "main": "main.js",
+  "types": "main.ts",
+  "license": "Apache-2.0",
+  "private": true,
+  "scripts": {
+    "import": "cdk8s import",
+    "synth": "cdk8s synth",
+    "compile": "tsc",
+    "watch": "tsc -w",
+    "test": "jest",
+    "test:ci": "jest --cache --cacheDirectory=.cache/jest",
+    "build": "npm run test && npm run synth",
+    "upgrade": "npm i cdk8s@latest cdk8s-cli@latest",
+    "upgrade:next": "npm i cdk8s@next cdk8s-cli@next",
+    "prettier:check": "prettier --plugin=@trivago/prettier-plugin-sort-imports --check .",
+    "prettier": "prettier --plugin=@trivago/prettier-plugin-sort-imports --cache --write .",
+    "gen-proxy": "ts-node lib/proxy-poc"
+  },
+  "dependencies": {
+    "@trivago/prettier-plugin-sort-imports": "6.0.2",
+    "@types/readline-sync": "1.4.8",
+    "cdk8s": "2.70.56",
+    "cdk8s-plus-34": "2.0.5",
+    "constructs": "10.6.0",
+    "prettier": "3.8.2",
+    "readline-sync": "1.4.10",
+    "ts-node": "10.9.2"
+  },
+  "devDependencies": {
+    "@swc/core": "1.15.24",
+    "@swc/jest": "0.2.39",
+    "@types/jest": "30.0.0",
+    "@types/node": "24.12.2",
+    "cdk8s-cli": "2.206.3",
+    "jest": "30.3.0",
+    "ts-jest": "29.4.9",
+    "typescript": "6.0.2"
+  }
+}

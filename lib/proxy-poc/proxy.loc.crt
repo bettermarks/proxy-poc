@@ -1,0 +1,91 @@
+Certificate:
+    Data:
+        Version: 3 (0x2)
+        Serial Number: 33 (0x21)
+    Signature Algorithm: sha256WithRSAEncryption
+        Issuer: CN=Bettermarks DEV, C=DE, ST=BERLIN, L=BERLIN, O=bettermarks.com/emailAddress=bmdev@bettermarks.de
+        Validity
+            Not Before: May 24 09:46:44 2023 GMT
+            Not After : May 21 09:46:44 2033 GMT
+        Subject: C=DE, ST=BERLIN, O=bettermarks.com, OU=secret squirrelz, CN=*.proxy.loc
+        Subject Public Key Info:
+            Public Key Algorithm: rsaEncryption
+                Public-Key: (2048 bit)
+                Modulus:
+                    00:a8:69:c2:3a:ea:d9:52:ae:23:3d:c5:3d:51:9c:
+                    b4:5b:3e:57:db:c8:a3:41:b6:8e:9b:6d:af:63:c5:
+                    25:fb:a4:15:d9:5c:c5:cf:93:1a:ee:77:64:0e:f7:
+                    d2:35:05:a7:dc:1a:d2:6f:63:a7:e0:b6:07:e6:e8:
+                    69:ff:dc:aa:1b:28:f8:07:5b:f6:76:f1:d5:9b:28:
+                    72:59:51:ba:89:43:6e:7a:ca:b5:7d:53:73:b8:3a:
+                    15:0e:ea:7f:2c:76:04:ad:fb:4a:45:34:e3:d6:e9:
+                    03:2f:06:d1:d4:45:91:09:a1:4f:29:16:f8:e8:51:
+                    8b:d0:37:a1:6c:c3:8f:08:6b:e7:a4:be:d7:45:d4:
+                    59:2e:73:49:79:41:0c:98:39:9a:68:37:07:75:e7:
+                    d5:64:9e:f1:11:f3:42:60:8c:68:1e:bc:7a:82:46:
+                    79:6f:c8:b2:7d:8d:96:6a:0f:7f:36:61:5f:e6:c9:
+                    67:9b:ff:b8:6a:c5:4e:6c:45:be:a9:dc:8f:e7:64:
+                    9a:26:fe:5e:ba:36:69:a9:8d:9f:4c:db:71:96:5d:
+                    b4:5c:7c:62:a7:83:d5:e1:ad:70:1b:d0:70:e5:d6:
+                    82:0e:61:50:be:2e:ef:45:c3:61:b7:75:a1:bb:d5:
+                    90:1c:dc:31:07:b6:44:4d:23:ac:a8:bd:e6:e1:58:
+                    85:49
+                Exponent: 65537 (0x10001)
+        X509v3 extensions:
+            X509v3 Basic Constraints: 
+                CA:FALSE
+            X509v3 Subject Key Identifier: 
+                F7:59:4D:F0:FB:F4:6C:02:6E:B9:F5:C3:CB:BE:39:6C:59:45:8A:E5
+            X509v3 Authority Key Identifier: 
+                keyid:09:DC:67:D8:8F:38:5B:FE:93:8F:0C:61:F8:62:0D:8C:68:69:1C:53
+                DirName:/CN=Bettermarks DEV/C=DE/ST=BERLIN/L=BERLIN/O=bettermarks.com/emailAddress=bmdev@bettermarks.de
+                serial:C2:AE:59:3F:99:63:72:BD
+
+            Netscape CA Revocation Url: 
+                https://static.bettermarks.org/ca-crl.pem
+            X509v3 Subject Alternative Name: 
+                DNS:proxy.loc, DNS:*.proxy.loc
+    Signature Algorithm: sha256WithRSAEncryption
+         00:ba:1c:1a:7c:8a:be:67:db:80:3c:7d:87:f5:f8:1f:b3:f7:
+         6b:78:1a:f9:c0:96:e4:ee:f3:5d:d3:d5:2d:93:57:21:99:17:
+         de:54:19:75:cf:8a:af:b0:29:88:f0:48:a4:d2:0f:87:d3:83:
+         26:a1:ec:30:cc:4d:73:df:c2:4e:eb:61:4c:aa:b7:f8:5f:ed:
+         d1:70:0d:5d:1c:74:89:76:3b:75:5b:69:47:ce:6e:18:52:5d:
+         0e:63:cf:2d:07:bf:93:fc:f6:e1:da:83:c8:e0:96:f7:b8:98:
+         b8:d2:fd:a3:29:d8:e8:c2:dc:ca:4a:d3:69:fd:da:f7:cf:61:
+         9e:d7:c0:fa:7f:ef:1d:5f:98:66:5f:af:a7:a5:f7:83:63:b3:
+         53:17:17:c5:37:13:c1:06:e0:9c:2d:a1:88:15:3a:21:9e:b3:
+         65:91:eb:d9:57:77:25:89:73:c9:37:46:bc:f1:e0:3d:21:fa:
+         08:35:f9:4b:30:f3:d2:aa:f0:5a:b1:c0:0d:a4:ba:90:c5:ba:
+         e3:6f:08:3d:d5:b3:9a:0a:a7:c9:f4:c1:d3:21:bf:23:c2:85:
+         0e:2e:d1:ff:b6:20:93:05:76:ac:cd:45:6e:02:e3:83:36:94:
+         48:1c:d8:39:1c:65:3a:3c:9d:5d:42:6c:2e:6b:af:21:43:31:
+         b1:f7:e9:24
+-----BEGIN CERTIFICATE-----
+MIIEujCCA6KgAwIBAgIBITANBgkqhkiG9w0BAQsFADCBiDEYMBYGA1UEAxMPQmV0
+dGVybWFya3MgREVWMQswCQYDVQQGEwJERTEPMA0GA1UECBMGQkVSTElOMQ8wDQYD
+VQQHEwZCRVJMSU4xGDAWBgNVBAoTD2JldHRlcm1hcmtzLmNvbTEjMCEGCSqGSIb3
+DQEJARYUYm1kZXZAYmV0dGVybWFya3MuZGUwHhcNMjMwNTI0MDk0NjQ0WhcNMzMw
+NTIxMDk0NjQ0WjBpMQswCQYDVQQGEwJERTEPMA0GA1UECBMGQkVSTElOMRgwFgYD
+VQQKEw9iZXR0ZXJtYXJrcy5jb20xGTAXBgNVBAsTEHNlY3JldCBzcXVpcnJlbHox
+FDASBgNVBAMUCyoucHJveHkubG9jMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIB
+CgKCAQEAqGnCOurZUq4jPcU9UZy0Wz5X28ijQbaOm22vY8Ul+6QV2VzFz5Ma7ndk
+DvfSNQWn3BrSb2On4LYH5uhp/9yqGyj4B1v2dvHVmyhyWVG6iUNuesq1fVNzuDoV
+Dup/LHYErftKRTTj1ukDLwbR1EWRCaFPKRb46FGL0DehbMOPCGvnpL7XRdRZLnNJ
+eUEMmDmaaDcHdefVZJ7xEfNCYIxoHrx6gkZ5b8iyfY2Wag9/NmFf5slnm/+4asVO
+bEW+qdyP52SaJv5eujZpqY2fTNtxll20XHxip4PV4a1wG9Bw5daCDmFQvi7vRcNh
+t3Whu9WQHNwxB7ZETSOsqL3m4ViFSQIDAQABo4IBSzCCAUcwCQYDVR0TBAIwADAd
+BgNVHQ4EFgQU91lN8Pv0bAJuufXDy745bFlFiuUwgb0GA1UdIwSBtTCBsoAUCdxn
+2I84W/6Tjwxh+GINjGhpHFOhgY6kgYswgYgxGDAWBgNVBAMTD0JldHRlcm1hcmtz
+IERFVjELMAkGA1UEBhMCREUxDzANBgNVBAgTBkJFUkxJTjEPMA0GA1UEBxMGQkVS
+TElOMRgwFgYDVQQKEw9iZXR0ZXJtYXJrcy5jb20xIzAhBgkqhkiG9w0BCQEWFGJt
+ZGV2QGJldHRlcm1hcmtzLmRlggkAwq5ZP5ljcr0wOAYJYIZIAYb4QgEEBCsWKWh0
+dHBzOi8vc3RhdGljLmJldHRlcm1hcmtzLm9yZy9jYS1jcmwucGVtMCEGA1UdEQQa
+MBiCCXByb3h5LmxvY4ILKi5wcm94eS5sb2MwDQYJKoZIhvcNAQELBQADggEBAAC6
+HBp8ir5n24A8fYf1+B+z92t4GvnAluTu813T1S2TVyGZF95UGXXPiq+wKYjwSKTS
+D4fTgyah7DDMTXPfwk7rYUyqt/hf7dFwDV0cdIl2O3VbaUfObhhSXQ5jzy0Hv5P8
+9uHag8jglve4mLjS/aMp2OjC3MpK02n92vfPYZ7XwPp/7x1fmGZfr6el94Njs1MX
+F8U3E8EG4JwtoYgVOiGes2WR69lXdyWJc8k3Rrzx4D0h+gg1+Usw89Kq8FqxwA2k
+upDFuuNvCD3Vs5oKp8n0wdMhvyPChQ4u0f+2IJMFdqzNRW4C44M2lEgc2DkcZTo8
+nV1CbC5rryFDMbH36SQ=
+-----END CERTIFICATE-----
